@@ -1,0 +1,31 @@
+<svg width="860" height="320" viewBox="0 0 860 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">BUSI classifier validation performance</title>
+  <desc id="desc">Validation accuracy is 93.59 percent, with benign recall 90.80 percent, malignant recall 95.24 percent, and normal recall 100 percent.</desc>
+  <rect width="860" height="320" rx="24" fill="#111827"/>
+  <rect x="28" y="28" width="804" height="264" rx="18" fill="#172033" stroke="#2E3B55"/>
+  <text x="56" y="70" fill="#F9FAFB" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Validation Performance</text>
+  <text x="56" y="98" fill="#B8C2D6" font-family="Segoe UI, Arial, sans-serif" font-size="14">Fixed 80/20 stratified split, ResNet18 transfer learning</text>
+  <g transform="translate(56 132)">
+    <text x="0" y="0" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Accuracy</text>
+    <rect x="0" y="12" width="640" height="18" rx="9" fill="#2A3448"/>
+    <rect x="0" y="12" width="599" height="18" rx="9" fill="#22C55E"/>
+    <text x="660" y="28" fill="#F9FAFB" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">93.59%</text>
+  </g>
+  <g transform="translate(56 184)">
+    <text x="0" y="0" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Benign recall</text>
+    <rect x="0" y="12" width="640" height="18" rx="9" fill="#2A3448"/>
+    <rect x="0" y="12" width="581" height="18" rx="9" fill="#38BDF8"/>
+    <text x="660" y="28" fill="#F9FAFB" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">90.80%</text>
+  </g>
+  <g transform="translate(56 236)">
+    <text x="0" y="0" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Malignant recall</text>
+    <rect x="0" y="12" width="640" height="18" rx="9" fill="#2A3448"/>
+    <rect x="0" y="12" width="610" height="18" rx="9" fill="#F97316"/>
+    <text x="660" y="28" fill="#F9FAFB" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">95.24%</text>
+  </g>
+  <g transform="translate(560 52)">
+    <rect x="0" y="0" width="220" height="54" rx="14" fill="#22304A" stroke="#33425F"/>
+    <text x="18" y="22" fill="#B8C2D6" font-family="Segoe UI, Arial, sans-serif" font-size="13">Correct predictions</text>
+    <text x="18" y="44" fill="#F9FAFB" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">146 / 156</text>
+  </g>
+</svg>
